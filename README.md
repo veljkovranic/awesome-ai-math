@@ -51,6 +51,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 ## Tools, Languages & Communities
 
 - [Lean](https://lean-lang.org/) – Interactive theorem prover and programming language.
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) – Open-source Lean 4 workbench for inspecting candidate proofs and replaying checks against the original theorem statements.
 - [Lean Zulip chat](https://leanprover.zulipchat.com/) – Main community hub for Lean users.
 - [Coq / Rocq](https://rocq-prover.org/) - 
 - [Isabelle](https://isabelle.in.tum.de/)
