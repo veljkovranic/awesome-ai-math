@@ -45,6 +45,13 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
   - [Git](https://github.com/math-inc/ZkLinalg)
 - **Erdős problem 1026**
  - [Blog post by Terry Tao](https://terrytao.wordpress.com/2025/12/08/the-story-of-erdos-problem-126/)
+
+- **An Unbalanced Bipartite Counterexample to the Beers–Botnan Total Persistence Conjecture**
+  - [Preprint (Hexagon)](https://hexagonmath.org/abs/2612.02788)
+  - [Zenodo](https://zenodo.org/records/25296292)
+  - [GitHub repo](https://github.com/nazeeh111/open-mathematics)
+
+  An edgewise filtration of the complete graph on twelve vertices through K_{5,7} has total first-homology persistence 520 over every field. Every Section 7 extremal filtration of Beers and Botnan has total 519. This disproves Conjecture 34 of their SoCG paper (Conjecture 2 in arXiv:2502.21294). Lean 4 checks supporting lemmas only. Unrefereed preprint.
     
 ---
 
@@ -87,4 +94,3 @@ PRs welcome! Ideas for contributions:
 - Datasets & open problem lists
 - Good surveys / tutorials on AI for math
 - Projects at the intersection of AI and formal methods
-
