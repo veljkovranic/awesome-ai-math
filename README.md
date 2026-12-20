@@ -54,6 +54,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome).
 - [Lean Zulip chat](https://leanprover.zulipchat.com/) – Main community hub for Lean users.
 - [Coq / Rocq](https://rocq-prover.org/) - 
 - [Isabelle](https://isabelle.in.tum.de/)
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
